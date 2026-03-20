@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ultimate Snack Box</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff8f0;
+            color: #333;
+        }
+        header {
+            background-color: #ff7f00; /* Orange color */
+            padding: 20px;
+            text-align: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav {
+            background-color: #ffa733;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            text-align: center;
+            padding: 40px 20px 60px 20px;
+            background-color: #fff3e0;
+        }
+        .hero img {
+            max-width: 90%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .hero h1 {
+            margin: 20px 0 10px;
+            font-size: 36px;
+            color: #ff6600;
+        }
+        .hero p {
+            font-size: 20px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .btn {
+            background-color: #ff7f00;
+            color: white;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn:hover {
+            background-color: #e36600;
+        }
+        .features {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .features h2 {
+            text-align: center;
+            font-size: 28px;
+            color: #ff6600;
+            margin-bottom: 20px;
+        }
+        .features ul {
+            list-style-type: disc;
+            padding-left: 40px;
+            font-size: 18px;
+            color: #444;
+        }
+        footer {
+            background-color: #ff7f00;
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            font-size: 14px;
+        }
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .hero h1 {
+                font-size: 28px;
+            }
+            .hero p {
+                font-size: 16px;
+            }
+            .btn {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        ULTIMATE SNACK BOX
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Snacks</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+        <a href="#">Cart</a>
+    </nav>
+
+    <section class="hero">
+        <img src="https://i.imgur.com/9pOJndo.jpg" alt="Ultimate Snack Box - 12 Delicious Snacks" />
+        <h1>12 Delicious Snacks</h1>
+        <p>Dry Fruit Ladoos | Healthy Namkeen | Nut Mixes</p>
+        <a href="#" class="btn">Shop Now</a>
+    </section>
+
+    <section class="features">
+        <h2>Why Choose Ultimate Snack Box?</h2>
+        <ul>
+            <li>Healthy Ingredients</li>
+            <li>Convenient Snack Packs</li>
+            <li>Perfect for On-the-Go</li>
+            <li>Nutritious & Delicious</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2024 Ultimate Snack Box. All rights reserved.
+    </footer>
+
+</body>
+</html>
